@@ -4,5 +4,5 @@ The Conversation Moderator is an android application based on the blabbertabber 
 
 These situation might include:
 
-* Conversation Moderator: 
+* Conversation Moderator: organizing a meetin 
 * Talk Encouragement: 
