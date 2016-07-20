@@ -1,1 +1,3 @@
-*****************
+| Splash Screen | Recording Screen | Summary Screen |
+|---------------|------------------|----------------|
+| ![splash screen](https://cloud.githubusercontent.com/assets/1020675/14581292/083df82e-039e-11e6-989d-43445cdd7433.png) | ![recording screen](https://cloud.githubusercontent.com/assets/1020675/14578352/2a2ed81c-033b-11e6-8de6-54e1fe6219cf.png) | ![summary screen](https://cloud.githubusercontent.com/assets/1020675/11888325/fca259bc-a4f0-11e5-9746-ee5a5b14ef5b.png) |
