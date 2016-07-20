@@ -1,4 +1,4 @@
-The application presents three possible screens (activities) for iteration.  
+The application presents three possible screens (activities) for interaction.  
 
 | Main Screen | Selection Screen | Recording Screen | Summary Screen |
 |---------------|------------------|------------------|----------------|
